@@ -1,16 +1,4 @@
-# Lab on DevOps (MCA-517(B)) — Practical Commands Cheat Sheet
 
----
-
-## Practical 01: Demonstrate how to create a GitHub account
-*No CLI commands required.*
-1. Visit [https://github.com](https://github.com) and click **Sign up**.
-2. Enter your email, password, and username, then complete verification.
-3. Select the **Free** plan, verify your email address, and sign in.
-
----
-
-## Practical 02: Exploring Git Commands through Collaborative Coding
 
 ### 1. Setup & Configuration
 ```bash
